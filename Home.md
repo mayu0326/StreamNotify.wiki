@@ -41,7 +41,7 @@ Bluesky にスマートに共有するためのデスクトップアプリケー
 ---
 
 ### 🛠️ 開発者・技術者向け
-- [開発者ガイド](developer_guide): 開発環境の構築からコントリビューションの流れについて。
+- [開発者ガイド](https://github.com/mayu0326/StreamNotify/blob/wiki/wiki/dev/developer_guide.md): 開発環境の構築からコントリビューションの流れについて。
 - [アーキテクチャ概要](architecture): アプリケーション全体の仕組みやクラス・モジュールの構成。
 - [プラグイン開発ガイド](plugin_development): プラグインの作成方法とAPIの仕様について。
 - [技術仕様書](technical_specs): コア機能やファイル・データベースなどの技術的な詳細仕様。
