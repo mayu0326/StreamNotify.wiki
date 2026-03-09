@@ -1,6 +1,7 @@
 # StreamNotify Wiki へようこそ
 
-StreamNotify は、YouTube やニコニコ動画の新着情報を検知し、Bluesky にスマートに共有するためのデスクトップアプリケーションです。
+StreamNotify は、YouTube やニコニコ動画の新着情報を検知し、  
+Bluesky にスマートに共有するためのデスクトップアプリケーションです。
 
 ---
 
